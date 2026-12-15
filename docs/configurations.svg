@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 240" role="img" aria-labelledby="title desc">
+<title id="title">Two competing six-site geometries</title>
+<desc id="desc">Read the horizontal lines periodically. Two groups of three on the left. One group of three and three single sites on the right. Small gaps have been enlarged.</desc>
+<rect width="860" height="240" rx="14" fill="#f2f6f7"/>
+<g font-family="Arial, sans-serif" fill="#112e3b" text-anchor="middle">
+<text x="215" y="40" font-size="20" font-weight="bold">3 + 3</text><text x="645" y="40" font-size="20" font-weight="bold">3 + 1 + 1 + 1</text>
+<path d="M430 24v160" stroke="#bacbd2"/>
+<path d="M45 108h340 m-340 -17v34 m340 -34v34" stroke="#86a3b0" stroke-width="2" fill="none"/><circle cx="115" cy="108" r="11.3" fill="#1857a0"/><path d="M110 108h10m-5 -5v10" stroke="#fff" stroke-width="2"/>
+<circle cx="140" cy="108" r="11.3" fill="#be4223"/><path d="M135 108h10" stroke="#fff" stroke-width="2"/>
+<circle cx="165" cy="108" r="11.3" fill="#1857a0"/><path d="M160 108h10m-5 -5v10" stroke="#fff" stroke-width="2"/>
+<circle cx="285" cy="108" r="11.3" fill="#be4223"/><path d="M280 108h10" stroke="#fff" stroke-width="2"/>
+<circle cx="310" cy="108" r="11.3" fill="#1857a0"/><path d="M305 108h10m-5 -5v10" stroke="#fff" stroke-width="2"/>
+<circle cx="335" cy="108" r="11.3" fill="#be4223"/><path d="M330 108h10" stroke="#fff" stroke-width="2"/>
+<path d="M475 108h340 m-340 -17v34 m340 -34v34" stroke="#86a3b0" stroke-width="2" fill="none"/><circle cx="485" cy="108" r="11.3" fill="#1857a0"/><path d="M480 108h10m-5 -5v10" stroke="#fff" stroke-width="2"/>
+<circle cx="510" cy="108" r="11.3" fill="#be4223"/><path d="M505 108h10" stroke="#fff" stroke-width="2"/>
+<circle cx="535" cy="108" r="11.3" fill="#1857a0"/><path d="M530 108h10m-5 -5v10" stroke="#fff" stroke-width="2"/>
+<circle cx="600" cy="108" r="11.3" fill="#be4223"/><path d="M595 108h10" stroke="#fff" stroke-width="2"/>
+<circle cx="690" cy="108" r="11.3" fill="#1857a0"/><path d="M685 108h10m-5 -5v10" stroke="#fff" stroke-width="2"/>
+<circle cx="780" cy="108" r="11.3" fill="#be4223"/><path d="M775 108h10" stroke="#fff" stroke-width="2"/>
+<text x="215" y="163" font-size="15">Two antipodal packed triples</text>
+<text x="645" y="163" font-size="15">One packed triple and three singletons</text>
+<text x="430" y="214" font-size="14" fill="#435c6b">One repeating cell per panel. Contact gaps are enlarged for visibility.</text>
+</g></svg>
