@@ -1,8 +1,37 @@
-# Coexistence in a six-site alternating Gaussian chain
+# Two triple points in a six-site alternating Gaussian chain
+
+[中文导读](docs/phase-zh.md) · [Proof draft](docs/extension.md) · [Transition table](results/transitions.csv) · [Cover log](results/gap-cover.txt) · [Derivative checks](results/gap-curve.txt)
+
+**Research draft, 15 December 2026.** In a unit cell of six alternating sites, how does the ground state change when both the minimum gap $h$ and the Gaussian parameter $s$ vary? The proposed classification covers $0<h\le0.06$ and $9\le s\le22$. Independent review is pending.
+
+![Four competing contact types and two triple points](docs/phases.png)
+
+A number in a block pattern counts consecutive sites linked by gaps of exactly $h$. For example, 5 + 1 is a packed group of five with one isolated site. The two extra patterns enter just over 5.6% of a period.
+
+| Gap | Proposed ground states in order of increasing $s$ |
+| --- | --- |
+| $0<h<h_1$ | A (3 + 3) → B (3 + 1 + 1 + 1) |
+| $h_1<h<h_2$ | A → C (4 + 1 + 1) → B |
+| $h_2<h\le0.06$ | A → D (5 + 1) → C → B |
+
+At $h_1\approx0.05627897709$, A, B and C tie at $s\approx20.990599$. At $h_2\approx0.05731881695$, A, C and D tie at $s\approx20.853407$. See the [full argument](docs/extension.md) for the intervals, equality cases and a small-gap expansion.
+
+### Reproduce the variable-gap calculation
+
+Run from the repository root with Python 3.10+ and assertions enabled. No third-party libraries are required for the checks.
+
+```sh
+python -B gap_cover.py
+python -B gap_curve.py
+python -B phase_table.py
+python -B -m unittest discover -s tests -v
+```
+
+The cover checks 3,777,030 nodes. The curve script verifies the local maxima and orders the competing scores. The table script regenerates 31 crossing brackets. The tests include a separate direct-space energy calculation. The optional figure script **plot_phases.py** uses Matplotlib and Microsoft YaHei on Windows. Set **CJK_FONT** and optionally **CJK_FONT_BOLD** to local font paths on other systems. The figure is illustrative. The interval argument does not rely on plot resolution.
+
+## Original fixed-gap calculation
 
 [中文研究笔记 · PDF](docs/note-zh.pdf) · [Proof and verification](docs/proof.md) · [Reference run](results/reference.txt)
-
-**Research draft, 15 December 2026.** A computer-assisted candidate proof for a fixed minimum gap. Independent mathematical review is pending.
 
 ![Two periodic cells showing the competing configurations](docs/configurations.svg)
 
@@ -20,7 +49,7 @@ $$21.7705678424 < s_* < 21.7705678425.$$
 
 Geometries are identified up to translation, reflection, cyclic shifts and simultaneous reversal of all signs. No assertion is made for arbitrary gap floors or particle counts.
 
-## Reproduce the checks
+### Reproduce the fixed-gap calculation
 
 Use Python 3.10+ with its standard library. Keep assertions enabled. Run from the repository root.
 
@@ -34,10 +63,6 @@ The reference run used CPython 3.12.1. The search visits **245,588 nodes**, with
 - [chains_check.py](chains_check.py) recomputes the bounds and exhausts the indicated box cover. Its separate four-site calculation is a baseline check.
 - [tests/test_real_space.py](tests/test_real_space.py) checks the crossing signs with a second implementation based on periodic image sums, and tests the symmetry and interval routines.
 - [docs/proof.md](docs/proof.md) explains which arguments must be checked by a reader. Passing the program alone cannot verify these arguments.
-
-## 中文概览
-
-本项目研究最小间距为周期千分之一的六粒子链。候选结论是，在指定范围内，最低能量排法只切换一次，临界点上两种排法共存。此前研究已经给出了两端的最优构型。本仓库尝试定位中间的切换点并排除第三类竞争者。证明和程序仍待独立复核。
 
 ## Provenance and limitations
 
